@@ -51,7 +51,7 @@ public class Main {
 //
 //        driver.close();
 
-        WebDriverManager.chromedriver().setup();
+        WebDriver.chromedriver().setup();
         WebDriver driver = new ChromeDriver();
         driver.manage().window().maximize();
         driver.get("https://automation.co.il/tutorials/selenium/demo1/indexID.html");
